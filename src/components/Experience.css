@@ -1,0 +1,65 @@
+.timeline { position: relative; margin-top: 0.5rem; }
+.timeline-line {
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--blue), var(--teal));
+}
+.timeline-item { padding-left: 2.5rem; padding-bottom: 2.5rem; position: relative; }
+.timeline-item:last-child { padding-bottom: 0; }
+
+.timeline-dot {
+  position: absolute;
+  left: -5px; top: 8px;
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+.dot-blue { background: var(--blue); box-shadow: 0 0 0 2px var(--blue); }
+.dot-teal { background: var(--teal); box-shadow: 0 0 0 2px var(--teal); }
+
+.exp-card {
+  background: #fff;
+  border: 1px solid var(--gray200);
+  border-radius: 16px;
+  padding: 1.6rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  transition: all 0.2s;
+}
+.exp-card:hover { box-shadow: 0 8px 28px rgba(0,0,0,0.1); transform: translateY(-2px); }
+
+.exp-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.exp-card-left { display: flex; gap: 0.9rem; align-items: flex-start; }
+.exp-icon {
+  width: 44px; height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #dbeafe, #d1fae5);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem; flex-shrink: 0;
+}
+.exp-type-badge {
+  font-size: 0.65rem; font-weight: 800;
+  padding: 0.2rem 0.6rem; border-radius: 100px;
+  background: #dbeafe; color: #1e40af;
+  letter-spacing: 0.05em; text-transform: uppercase;
+  white-space: nowrap;
+}
+.exp-role    { font-family: 'Outfit', sans-serif; font-size: 1rem; font-weight: 800; color: var(--gray900); margin-bottom: 0.2rem; letter-spacing: -0.01em; }
+.exp-company { font-size: 0.875rem; font-weight: 700; color: var(--blue); margin-bottom: 0.4rem; }
+.exp-meta    { display: flex; gap: 1rem; font-size: 0.76rem; color: #9ca3af; flex-wrap: wrap; }
+.exp-desc    { font-size: 0.875rem; color: var(--gray500); line-height: 1.75; margin-bottom: 0.9rem; }
+
+.exp-achievements h4 { font-size: 0.8rem; font-weight: 800; color: var(--gray700); margin-bottom: 0.45rem; letter-spacing: 0.03em; }
+.exp-achievements ul { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.3rem; }
+.exp-achievements li { font-size: 0.78rem; color: var(--gray500); display: flex; align-items: flex-start; gap: 0.5rem; }
+.exp-achievements li::before { content: "•"; color: var(--teal); font-weight: 900; flex-shrink: 0; margin-top: 1px; }
+
+.exp-skills-label { font-size: 0.78rem; font-weight: 800; color: var(--gray700); margin: 0.75rem 0 0.45rem; letter-spacing: 0.03em; }
+.exp-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.exp-tag  { font-size: 0.7rem; padding: 0.22rem 0.6rem; border-radius: 100px; background: #f0fdf9; color: var(--teal2); border: 1px solid #a7f3d0; font-weight: 600; }

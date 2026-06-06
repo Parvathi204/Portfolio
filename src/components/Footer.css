@@ -1,0 +1,24 @@
+.footer { background:linear-gradient(135deg,#1e293b,#134e4a); color:#fff; padding:3rem 2rem 1.75rem; }
+.footer-inner { max-width:1200px; margin:0 auto; }
+.footer-top { display:grid; grid-template-columns:1.2fr 1fr 1fr; gap:3rem; margin-bottom:2rem; }
+
+.footer-logo { font-family:'Outfit',sans-serif; font-size:1.3rem; font-weight:900; color:#60a5fa; margin-bottom:.4rem; }
+.footer-logo span { color:#34d399; }
+.footer-p       { font-size:.82rem; color:#94a3b8; line-height:1.7; margin-top:.3rem; }
+.footer-tagline { font-size:.76rem; color:#64748b; margin-top:.75rem; font-style:italic; }
+
+.footer-col h4  { font-size:.82rem; font-weight:800; color:#e2e8f0; margin-bottom:.7rem; letter-spacing:.04em; text-transform:uppercase; }
+.footer-col span{ display:block; font-size:.82rem; color:#94a3b8; margin-bottom:.38rem; cursor:pointer; transition:color .2s; }
+.footer-col span:hover { color:#60a5fa; }
+.footer-col a   { display:block; font-size:.82rem; color:#94a3b8; text-decoration:none; margin-bottom:.38rem; transition:color .2s; }
+.footer-col a:hover { color:#60a5fa; }
+
+.footer-socials { display:flex; gap:.7rem; margin-top:.5rem; }
+.footer-soc { width:40px; height:40px; border-radius:10px; border:1px solid rgba(255,255,255,.1); display:flex; align-items:center; justify-content:center; text-decoration:none; color:#94a3b8; font-size:.74rem; font-weight:800; transition:all .2s; font-family:'Outfit',sans-serif; }
+.footer-soc:hover { border-color:#60a5fa; color:#60a5fa; }
+
+.footer-avail { font-size:.76rem; color:#64748b; margin-top:.9rem; line-height:1.6; }
+
+.footer-bottom { border-top:1px solid rgba(255,255,255,.08); padding-top:1.2rem; display:flex; justify-content:space-between; align-items:center; font-size:.76rem; color:#64748b; flex-wrap:wrap; gap:.5rem; }
+
+@media(max-width:900px) { .footer-top { grid-template-columns:1fr; gap:2rem; } }

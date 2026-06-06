@@ -1,0 +1,34 @@
+.achievements-section { background: #fff; }
+
+.ach-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 1.4rem;
+}
+.ach-card {
+  background: #fff;
+  border: 1px solid var(--gray200);
+  border-radius: 18px;
+  padding: 1.65rem;
+  transition: all 0.2s;
+}
+.ach-card:hover { box-shadow: 0 10px 28px rgba(0,0,0,0.08); }
+
+.ach-card-head { display:flex; align-items:center; gap:.9rem; margin-bottom:1.15rem; }
+.ach-icon { width:52px; height:52px; border-radius:14px; display:flex; align-items:center; justify-content:center; font-size:1.4rem; flex-shrink:0; }
+.ai-orange { background:linear-gradient(135deg,#fef3c7,#fde68a); }
+.ai-blue   { background:linear-gradient(135deg,#dbeafe,#bfdbfe); }
+.ai-green  { background:linear-gradient(135deg,#d1fae5,#a7f3d0); }
+.ai-pink   { background:linear-gradient(135deg,#fce7f3,#fbcfe8); }
+.ach-card h3 { font-family:'Outfit',sans-serif; font-size:.98rem; font-weight:800; color:var(--gray900); letter-spacing:-.01em; }
+
+.ach-list { list-style:none; padding:0; display:flex; flex-direction:column; gap:.6rem; }
+.ach-item { padding:.6rem .75rem; background:var(--gray50); border-radius:10px; border-left:3px solid transparent; }
+.al-blue   { border-left-color:var(--blue); }
+.al-orange { border-left-color:#f59e0b; }
+.al-green  { border-left-color:var(--teal); }
+.al-pink   { border-left-color:#ec4899; }
+.ach-item h5 { font-size:.83rem; font-weight:700; color:var(--gray900); }
+.ach-item p  { font-size:.76rem; color:#9ca3af; margin-top:.1rem; }
+
+@media (max-width:900px) { .ach-grid { grid-template-columns:1fr; } }
